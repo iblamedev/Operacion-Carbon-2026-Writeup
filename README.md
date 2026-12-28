@@ -8,7 +8,7 @@
 
 ---
 
-## 📊 Solved Challenges & Writeups (8 / 12)
+## Solved Challenges & Writeups (8 / 12)
 
 | # | Challenge | Category | Difficulty | Key Technique | Writeup |
 |---:|---|---|---|---|---|
@@ -23,7 +23,7 @@
 
 ---
 
-## 🏁 Highlights & Takeaways
+## Highlights & Takeaways
 
 - **Early-solve velocity matters:** With 12-hour dynamic score decay and +5 First Blood bonuses, grabbing fast solves on Day 1 put `iblamedev` (**701 pts, 8/12**) ahead of players who finished later with **11/12 (690 pts)** and even **12/12 (653 pts)**.
 - **Category sweeps:** Cleared **2/2 Tools**, **2/2 Memory**, and the **Hard full-chain → shell** capstone (`The service desk`).
