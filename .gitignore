@@ -1,0 +1,8 @@
+# Session & local scratch artifacts (never commit)
+scratch/
+*cookies*.json
+*.cookie
+.chromium-profile/
+*.log
+__pycache__/
+*.pyc
